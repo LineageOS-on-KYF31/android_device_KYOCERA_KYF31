@@ -69,3 +69,14 @@ on property:sys.ims.QMI_DAEMON_STATUS=1
 on property:sys.boot_completed=1
     # Enable ZRAM on boot_complete
     swapon_all /vendor/etc/fstab.qcom
+
+on post-fs-data
+    rm /data/logcat.txt
+    start boot_logcat_main
+
+service boot_logcat_main /system/bin/logcat -f /data/logcat.txt
+    class main
+    user root
+    group root system
+    disabled
+    oneshot

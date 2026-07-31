@@ -13,25 +13,22 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-$(call inherit-product, device/wingtech/wt88047/full_wt88047.mk)
+$(call inherit-product, device/KYOCERA/KYF31/full_KYF31.mk)
 
 # Inherit some common LineageOS stuff.
 $(call inherit-product, vendor/lineage/config/common_mini_phone.mk)
 
 # Must define platform variant before including any common things
-TARGET_BOARD_PLATFORM_VARIANT := msm8916
+TARGET_BOARD_PLATFORM_VARIANT := msm8909
 
-# Assert
-TARGET_OTA_ASSERT_DEVICE := HM2014811,HM2014812,HM2014813,HM2014814,HM2014815,HM2014816,HM2014817,HM2014818,HM2014819,HM2014820,HM2014821,HM2014112,wt88047,wt86047
+PRODUCT_NAME := lineage_KYF31
+BOARD_VENDOR := KDDI
+PRODUCT_DEVICE := KYF31
 
-PRODUCT_NAME := lineage_wt88047
-BOARD_VENDOR := wingtech
-PRODUCT_DEVICE := wt88047
-
-PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
+PRODUCT_GMS_CLIENTID_BASE := android-KYOCERA
 
 # Build fingerprint
-BUILD_FINGERPRINT="Xiaomi/2014817/HM2014817:5.1.1/LMY47V/V9.2.5.0.LHJMIEK:user/release-keys"
+BUILD_FINGERPRINT="KDDI/KYF31_jp_kdi/KYF31:5.1.1/301.0.4d20/301.0.4d20:user/test-keys"
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    PRIVATE_BUILD_DESC="2014817-user 5.1.1 LMY47V V9.2.5.0.LHJMIEK release-keys"
+    PRIVATE_BUILD_DESC="KYF31_jp_kdi-user 5.1.1 301.0.4d20 301.0.4d20 test-keys"
