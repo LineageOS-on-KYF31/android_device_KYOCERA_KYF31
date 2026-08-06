@@ -1,0 +1,9 @@
+type leds_ledlight_device, dev_type;
+
+# hal_light_default (the domain android.hardware.light@2.0-service.lv5216
+# runs as, per hal_light_default_exec's init_daemon_domain() transition in
+# AOSP's own hal_light_default.te) already has rw access to sysfs_leds
+# generically, which covers backlightinfo/button-backlight/ledinfo/
+# mobilelightinfo. It has no rights to this misc device by default, so grant
+# them here, including ioctl (bundled in rw_file_perms).
+allow hal_light_default leds_ledlight_device:chr_file rw_file_perms;
