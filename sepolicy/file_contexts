@@ -7,3 +7,13 @@
 /dev/leds-ledlight    u:object_r:leds_ledlight_device:s0
 
 /sys/devices/soc\.0/78b9000\.i2c/i2c-5/5-0038/keypad_mode                        u:object_r:sysfs_keypad:s0
+
+### FOR 08.Modem ###
+#J-38-125036 [J-38UIM0004]add uimd
+/system/bin/uimd    u:object_r:uimd_exec:s0
+#KA43-183765[KA43UIM0008]add uimd_socket
+/dev/socket/uimd    u:object_r:uimd_socket:s0
+
+
+/(vendor|system/vendor)/bin/init\.program_bdaddr\.sh                    u:object_r:bluetooth_loader_exec:s0
+/(vendor|system/vendor)/bin/awk                                         u:object_r:awktool_exec:s0

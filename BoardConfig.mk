@@ -67,13 +67,13 @@ TARGET_NO_RPC := true
 # Kernel
 BOARD_KERNEL_IMAGE_NAME := zImage-dtb
 TARGET_KERNEL_SOURCE := kernel/KYOCERA/KYF31/
-TARGET_KERNEL_CONFIG := msm8909-1gb-perf_defconfig
+TARGET_KERNEL_CONFIG := lineageos_kyf31_defconfig
 
 # Kernel - prebuilt
-TARGET_FORCE_PREBUILT_KERNEL := true
-ifeq ($(TARGET_FORCE_PREBUILT_KERNEL),true)
-TARGET_PREBUILT_KERNEL := $(DEVICE_PATH)/prebuilts/kernel
-endif
+#TARGET_FORCE_PREBUILT_KERNEL := true
+#ifeq ($(TARGET_FORCE_PREBUILT_KERNEL),true)
+#TARGET_PREBUILT_KERNEL := $(DEVICE_PATH)/prebuilts/kernel
+#endif
 
 # Power
 TARGET_HAS_NO_POWER_STATS := true

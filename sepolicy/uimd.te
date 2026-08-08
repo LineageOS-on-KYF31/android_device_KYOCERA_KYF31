@@ -1,0 +1,3 @@
+type uimd, domain;
+type uimd_exec, exec_type, file_type;
+type uimd_socket, file_type;
